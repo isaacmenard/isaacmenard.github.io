@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sheep Seeker · Press Kit</title>
+<meta name="description" content="Press kit for Sheep Seeker: fact sheet, trailer, screenshots and logos.">
+<meta property="og:title" content="Sheep Seeker · Press Kit">
+<meta property="og:description" content="A fast-paced 3D platformer: race through the levels and catch every sheep, solo or with a friend. On Steam.">
+<meta property="og:image" content="https://isaacmenard.github.io/presskit/sheepseeker/art/main-capsule-1232x706.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Geologica:wght@400;600;700;900&display=swap" rel="stylesheet">
+<style>
+  /* The game's UI, from the High-Fi page of the SheepSeeker Figma file: sky behind
+     a white frame, maroon slanted title bands (the pause menu), white panels with
+     a pink gingham, maroon buttons with two diagonal stripes and a cream label,
+     and the selected button in yellow with its stripes and label in red.
+     Dela Gothic One for titles, Geologica for everything else. */
+  :root {
+    --maroon: #4A1010;
+    --maroon-deep: #591414;
+    --maroon-stripe: #633737;
+    --cream: #F8E2B2;
+    --yellow: #FFF1AC;
+    --red: #FF1452;
+    --rank: #FF2E3E;
+    --ink: #2A0B0B;
+    --ink-muted: #6B4A4A;
+    --panel: rgba(255,255,255,.9);
+    --line: rgba(74,16,16,.14);
+    --font-title: 'Dela Gothic One', 'Arial Black', sans-serif;
+    --font-body: 'Geologica', 'Segoe UI', system-ui, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { color-scheme: light; }
+  body {
+    margin: 0;
+    color: var(--ink);
+    font: 17px/1.6 var(--font-body);
+    background: #7CC3EA;
+  }
+  /* The start screen's sky, softened, under its cyan wash, and the thin white
+     frame it draws inset from the edge of the screen. */
+  body::before {
+    content: ""; position: fixed; inset: -20px; z-index: -1;
+    background: linear-gradient(rgba(0,212,255,.14), rgba(0,212,255,.14)), url(ui/sky.jpg) center / cover;
+    filter: blur(3px) saturate(1.05);
+  }
+  body::after { content: ""; position: fixed; inset: 20px; border: 2px solid rgba(255,255,255,.6); pointer-events: none; }
+  main { max-width: 1000px; margin: 0 auto; padding: 48px 20px 80px; }
+
+  /* A panel: translucent white over the pink gingham of the menus. */
+  .sheet { margin-top: 34px; }
+  .sheet > .in {
+    position: relative;
+    padding: 0 28px 28px;
+    border-radius: 6px;
+    background:
+      repeating-linear-gradient(0deg, rgba(255,20,82,.045) 0 22px, transparent 22px 44px),
+      repeating-linear-gradient(90deg, rgba(255,20,82,.045) 0 22px, transparent 22px 44px),
+      var(--panel);
+    backdrop-filter: blur(6px);
+    box-shadow: 0 10px 30px rgba(42,11,11,.18);
+  }
+  @media (max-width: 600px) { .sheet > .in { padding: 0 16px 20px; } }
+
+  /* The pause menu's title band: maroon, leaning, white Dela Gothic. */
+  h2 {
+    display: inline-block;
+    margin: -14px 0 20px -12px;
+    padding: 10px 34px 8px 26px;
+    font: 400 1.6rem/1.2 var(--font-title);
+    color: #fff;
+    background: var(--maroon-deep);
+    clip-path: polygon(14px 0, 100% 0, calc(100% - 14px) 100%, 0 100%);
+  }
+
+  .hero { margin-top: 0; }
+  .hero > .in { padding: 34px 24px 32px; text-align: center; background: none; box-shadow: none; backdrop-filter: none; }
+  .hero .logo { width: 100%; max-width: 560px; display: block; margin: 0 auto 8px; filter: drop-shadow(0 8px 18px rgba(0,40,80,.3));
+    /* The swoosh in the PNG ends on a straight cut at its left and bottom edges. */
+    -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 24%), linear-gradient(0deg, transparent 0, #000 14%); -webkit-mask-composite: source-in;
+    mask-image: linear-gradient(90deg, transparent 0, #000 24%), linear-gradient(0deg, transparent 0, #000 14%); mask-composite: intersect; }
+  .tagline { font-size: 1.15rem; font-weight: 600; color: #fff; max-width: 640px; margin: 0 auto; text-shadow: 0 2px 10px rgba(0,30,60,.55); }
+  .tagline mark { color: var(--ink); }
+  .release { display: inline-block; margin: 16px 0 0; padding: 3px 14px; background: var(--maroon); color: var(--cream); letter-spacing: .12em; text-transform: uppercase; font-weight: 700; font-size: .8rem; border-radius: 3px; }
+
+  .actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin-top: 24px; }
+  /* A menu button: two stripes cut across its left end, a hairline under the label. */
+  .btn {
+    position: relative; overflow: hidden; display: inline-block;
+    min-width: 200px; padding: 14px 28px 16px 52px;
+    font: 700 1rem var(--font-body); letter-spacing: .04em; text-transform: uppercase;
+    color: var(--cream); text-decoration: none; text-align: center;
+    background: rgba(74,16,16,.88); border-radius: 5px;
+    transition: transform .08s, background-color .12s;
+  }
+  .btn::before, .btn::after { content: ""; position: absolute; top: -20px; bottom: -20px; background: var(--maroon-stripe); transform: skewX(-30deg); }
+  .btn::before { left: -18px; width: 30px; }
+  .btn::after { left: 22px; width: 9px; }
+  .btn span { position: relative; display: inline-block; padding-bottom: 4px; border-bottom: 1px solid currentColor; }
+  .btn.primary { background: var(--yellow); color: var(--red); font-weight: 900; }
+  .btn.primary::before, .btn.primary::after { background: var(--red); }
+  .btn:hover { background: var(--maroon); }
+  .btn.primary:hover { background: #fff; }
+  @media (prefers-reduced-motion: no-preference) {
+    .btn:hover { transform: translateY(-2px); }
+    .btn:active { transform: translateY(1px); }
+  }
+
+  /* The fact sheet reads like the leaderboard: a maroon cell, then the entry. */
+  table { width: 100%; border-collapse: separate; border-spacing: 0 6px; }
+  td { padding: 8px 12px; vertical-align: top; background: rgba(255,255,255,.75); }
+  td:first-child {
+    width: 30%; position: relative; padding-left: 26px;
+    font-weight: 700; text-transform: uppercase; font-size: .78rem; letter-spacing: .08em;
+    color: var(--cream); background: var(--maroon); border-radius: 4px 0 0 4px; padding-top: 11px;
+  }
+  td:first-child::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 12px; background: var(--rank); clip-path: polygon(0 0, 100% 0, 60% 100%, 0 100%); border-radius: 4px 0 0 4px; }
+  td:last-child { border-radius: 0 4px 4px 0; }
+  @media (max-width: 600px) {
+    td { display: block; width: 100% !important; }
+    td:first-child { border-radius: 4px 4px 0 0; }
+    td:last-child { border-radius: 0 0 4px 4px; }
+  }
+
+  p { margin: 0 0 14px; }
+  .lead { font-size: 1.08rem; }
+  strong { color: var(--maroon); font-weight: 900; }
+  mark { background: var(--yellow); color: var(--red); font-weight: 900; padding: 0 4px; border-radius: 3px; }
+  a { color: var(--maroon); font-weight: 600; text-decoration-color: var(--red); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+  a:hover { color: var(--red); }
+
+  video { width: 100%; display: block; border: 3px solid var(--maroon); border-radius: 6px; background: #000; }
+
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .grid a { display: block; border: 3px solid var(--maroon); border-radius: 6px; overflow: hidden; transition: transform .08s, border-color .12s; }
+  .grid a:hover { border-color: var(--red); }
+  @media (prefers-reduced-motion: no-preference) { .grid a:hover { transform: translateY(-3px); } }
+  .grid img { width: 100%; display: block; aspect-ratio: 16 / 9; object-fit: cover; }
+
+  .clips { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; margin-top: 18px; }
+  .clips figure { margin: 0; }
+  .clips figcaption { display: inline-block; margin-top: 6px; padding: 1px 10px; font-weight: 700; font-size: .75rem; text-transform: uppercase; letter-spacing: .1em; color: var(--cream); background: var(--maroon); border-radius: 3px; }
+
+  .downloads { list-style: none; padding: 0; margin: 0; }
+  .downloads li { padding: 8px 0; border-bottom: 1px solid var(--line); }
+  .downloads li::before { content: "▶ "; color: var(--red); font-size: .75em; }
+  .note { color: var(--ink-muted); font-size: .9rem; margin-top: 12px; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  @media (max-width: 700px) { .two { grid-template-columns: 1fr; } }
+  .two > div { min-width: 0; }
+  .team { columns: 2; padding: 0; margin: 0; list-style: none; }
+  .team li { break-inside: avoid; }
+</style>
+</head>
+<body>
+<main>
+
+  <section class="sheet hero"><div class="in"><div class="veil">
+    <img class="logo" src="logos/logo-transparent-1256x720.png" alt="Sheep Seeker">
+    <p class="tagline">A fast-paced 3D platformer. Race through the levels and catch <mark>every sheep</mark> as fast as you can, solo or with a friend.</p>
+    <p class="release">Steam · Windows · Out now</p>
+    <div class="actions">
+      <a class="btn primary" href="https://store.steampowered.com/app/3113650"><span>Steam page</span></a>
+      <a class="btn" href="https://store.steampowered.com/app/3177370"><span>Free demo</span></a>
+      <a class="btn" href="presskit.zip"><span>Download everything (.zip)</span></a>
+    </div>
+  </div></div></section>
+
+  <section class="sheet"><div class="in">
+    <h2><span>Fact sheet</span></h2>
+    <table>
+      <tr><td>Title</td><td>Sheep Seeker</td></tr>
+      <tr><td>Developer</td><td>A team of 10, led by Isaac Menard</td></tr>
+      <tr><td>Publisher</td><td>Isaac Menard</td></tr>
+      <tr><td>Genre</td><td>Action, racing, 3D platformer</td></tr>
+      <tr><td>Release date</td><td>August 1, 2025</td></tr>
+      <tr><td>Platforms</td><td>Steam, Windows 8.1 / 10 / 11 (64-bit)</td></tr>
+      <tr><td>Price</td><td>$9.99. Free demo on Steam</td></tr>
+      <tr><td>Modes</td><td>Solo, 2-player online co-op</td></tr>
+      <tr><td>Languages</td><td>English, French, German, Italian, Spanish. Full audio in all five</td></tr>
+      <tr><td>Steam features</td><td>Global leaderboards, achievements, stats, Steam Cloud, Steam Timeline, Family Sharing</td></tr>
+      <tr><td>Press contact</td><td><a href="mailto:menardisaac@gmail.com">menardisaac@gmail.com</a></td></tr>
+    </table>
+  </div></section>
+
+  <section class="sheet"><div class="in">
+    <h2><span>Description</span></h2>
+    <p class="lead">You are not a shepherd. You are an athlete. Speed through fast-paced levels and herd sheep in a futuristic medieval competition, the <mark>Sheep Seeker World Tournament</mark>.</p>
+    <p><strong>Co-op race.</strong> Team up with a friend and find every hidden sheep in the level together.</p>
+    <p><strong>Solo.</strong> Play alone and compete against players from around the world.</p>
+    <p><strong>Loadouts.</strong> Before each run, pick the abilities you take with you: throw a bomb, an anti-gravity zone or a clone, or slow time.</p>
+    <p><strong>Leaderboards.</strong> Find shortcuts, improve your times and climb the global leaderboard.</p>
+  </div></section>
+
+  <section class="sheet"><div class="in">
+    <h2><span>Trailer</span></h2>
+    <video controls preload="metadata" poster="screenshots/screenshot_07.jpg" src="trailer/sheep-seeker-trailer.mp4"></video>
+    <div class="clips">
+      <figure><video muted loop playsinline controls preload="metadata" src="trailer/clip-coop-race.mp4"></video><figcaption>Co-op race</figcaption></figure>
+      <figure><video muted loop playsinline controls preload="metadata" src="trailer/clip-solo.mp4"></video><figcaption>Solo</figcaption></figure>
+      <figure><video muted loop playsinline controls preload="metadata" src="trailer/clip-loadouts.mp4"></video><figcaption>Loadouts</figcaption></figure>
+    </div>
+    <ul class="downloads" style="margin-top:14px">
+      <li><a href="trailer/sheep-seeker-trailer.mp4" download>Trailer, 1080p MP4, 33 s</a></li>
+      <li><a href="trailer/clip-coop-race.mp4" download>Co-op race clip, MP4, 10 s</a></li>
+      <li><a href="trailer/clip-solo.mp4" download>Solo clip, MP4, 5 s</a></li>
+      <li><a href="trailer/clip-loadouts.mp4" download>Loadouts clip, MP4, 9 s</a></li>
+    </ul>
+  </div></section>
+
+  <section class="sheet"><div class="in">
+    <h2><span>Screenshots</span></h2>
+    <div class="grid">
+      <a href="screenshots/screenshot_01.jpg"><img src="screenshots/screenshot_01.jpg" alt="Screenshot 1" loading="lazy"></a>
+      <a href="screenshots/screenshot_02.jpg"><img src="screenshots/screenshot_02.jpg" alt="Screenshot 2" loading="lazy"></a>
+      <a href="screenshots/screenshot_03.jpg"><img src="screenshots/screenshot_03.jpg" alt="Screenshot 3" loading="lazy"></a>
+      <a href="screenshots/screenshot_04.jpg"><img src="screenshots/screenshot_04.jpg" alt="Screenshot 4" loading="lazy"></a>
+      <a href="screenshots/screenshot_05.jpg"><img src="screenshots/screenshot_05.jpg" alt="Screenshot 5" loading="lazy"></a>
+      <a href="screenshots/screenshot_06.jpg"><img src="screenshots/screenshot_06.jpg" alt="Screenshot 6" loading="lazy"></a>
+      <a href="screenshots/screenshot_07.jpg"><img src="screenshots/screenshot_07.jpg" alt="Screenshot 7" loading="lazy"></a>
+      <a href="screenshots/screenshot_08.jpg"><img src="screenshots/screenshot_08.jpg" alt="Screenshot 8" loading="lazy"></a>
+      <a href="screenshots/screenshot_09.jpg"><img src="screenshots/screenshot_09.jpg" alt="Screenshot 9" loading="lazy"></a>
+    </div>
+    <p class="note">1920×1080, no watermark. Click to open full size.</p>
+  </div></section>
+
+  <section class="sheet"><div class="in two">
+    <div>
+      <h2><span>Logo</span></h2>
+      <ul class="downloads">
+        <li><a href="logos/logo-transparent-1256x720.png" download>Logo, transparent PNG, 1256×720</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2><span>Key art</span></h2>
+      <ul class="downloads">
+        <li><a href="art/main-capsule-1232x706.jpg" download>Main capsule, 1232×706</a></li>
+        <li><a href="art/header-capsule-920x430.jpg" download>Header capsule, 920×430</a></li>
+        <li><a href="art/small-capsule-462x174.jpg" download>Small capsule, 462×174</a></li>
+        <li><a href="art/vertical-capsule-748x896.jpg" download>Vertical capsule, 748×896</a></li>
+        <li><a href="art/library-capsule-600x900.jpg" download>Library capsule, 600×900</a></li>
+        <li><a href="art/library-hero-3840x1240.jpg" download>Library hero, 3840×1240</a></li>
+        <li><a href="art/page-background-1438x810.png" download>Store page background, 1438×810</a></li>
+        <li><a href="art/leaderboard-1600x896.jpg" download>Leaderboard, 1600×896</a></li>
+      </ul>
+    </div>
+  </div></section>
+
+  <section class="sheet"><div class="in two">
+    <div>
+      <h2><span>Team</span></h2>
+      <ul class="team">
+        <li>Isaac Menard</li>
+        <li>Luna Garcin</li>
+        <li>Alexander Kirk</li>
+        <li>Séverin Richard</li>
+        <li>Matthieu Farrow</li>
+        <li>François Hanus</li>
+        <li>Quentin Eung</li>
+        <li>Mattéo Glairon-Mondet</li>
+        <li>Lucas Renard</li>
+        <li>Céline Truong</li>
+      </ul>
+    </div>
+    <div>
+      <h2><span>Contact</span></h2>
+      <p>Press, keys and interviews:<br><a href="mailto:menardisaac@gmail.com">menardisaac@gmail.com</a></p>
+      <p class="note">Every asset on this page may be used freely for coverage of the game.</p>
+      <p class="note">Also by Isaac Menard: <a href="../ghostinthesqldata/index.html">Ghost in the SQL Data</a>.</p>
+    </div>
+  </div></section>
+
+</main>
+</body>
+</html>

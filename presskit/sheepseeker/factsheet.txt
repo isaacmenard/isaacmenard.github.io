@@ -1,0 +1,33 @@
+SHEEP SEEKER - FACT SHEET
+
+Developer             : A team of 10, led by Isaac Menard
+Publisher             : Isaac Menard
+Genre                 : Action, racing, 3D platformer
+Release date          : August 1, 2025
+Platforms             : Steam, Windows 8.1 / 10 / 11 (64-bit)
+Price                 : $9.99. Free demo on Steam
+Modes                 : Solo, 2-player online co-op
+Languages             : English, French, German, Italian, Spanish (full audio in all five)
+Steam features        : Global leaderboards, achievements, stats, Steam Cloud,
+                        Steam Timeline, Family Sharing
+Steam page            : https://store.steampowered.com/app/3113650
+Free demo             : https://store.steampowered.com/app/3177370
+Press contact         : menardisaac@gmail.com
+
+TEAM
+Isaac Menard, Luna Garcin, Alexander Kirk, Severin Richard, Matthieu Farrow,
+Francois Hanus, Quentin Eung, Matteo Glairon-Mondet, Lucas Renard, Celine Truong
+
+SHORT DESCRIPTION
+A fast-paced 3D platformer. Race through the levels and catch every sheep as fast as
+you can, solo or with a friend.
+
+LONG DESCRIPTION
+You are not a shepherd. You are an athlete. Speed through fast-paced levels and herd
+sheep in a futuristic medieval competition, the Sheep Seeker World Tournament.
+
+Co-op race. Team up with a friend and find every hidden sheep in the level together.
+Solo. Play alone and compete against players from around the world.
+Loadouts. Before each run, pick the abilities you take with you: throw a bomb, an
+anti-gravity zone or a clone, or slow time.
+Leaderboards. Find shortcuts, improve your times and climb the global leaderboard.
