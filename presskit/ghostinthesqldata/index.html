@@ -102,6 +102,17 @@
   .note { color: var(--ink-muted); font-size: .9rem; margin-top: 12px; }
   .two { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
   @media (max-width: 700px) { .two { grid-template-columns: 1fr; } }
+  .feature { margin: 0 0 20px; padding: 16px 20px; background: var(--highlight-wash); border-left: 6px solid var(--highlight); }
+  .feature p { margin: 0 0 6px; font: 400 1.35rem/1.35 var(--font-serif); }
+  .feature cite { font-style: normal; font-weight: 700; font-size: .85rem; letter-spacing: .06em; text-transform: uppercase; }
+  .press-wrap { overflow-x: auto; }
+  table.press th { text-align: left; font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-soft); padding: 6px 10px; border-bottom: 2px solid var(--ink); }
+  table.press td { font-size: .9rem; }
+  table.press td:first-child { width: auto; font-size: .8rem; padding-top: 9px; }
+  table.press td:nth-child(2) { white-space: nowrap; color: var(--ink-soft); }
+  table.press td:last-child { font-style: italic; }
+  table.press q { quotes: "“" "”"; }
+  table.press .none { color: var(--board-line); font-style: normal; }
 </style>
 </head>
 <body>
@@ -140,6 +151,22 @@
     <p>Use SQL to explore the data, filter it and join the tables. The first cases teach you the basics, and the later ones only give you the question.</p>
     <p>Use an investigator’s board to pin your results, their charts and your notes, then connect the clues to solve the case.</p>
     <p>Every case takes place in Paris: a school fire, a metro ticket with no name, or even a crown stolen from the Musée d’Orsay.</p>
+  </section>
+
+  <section class="sheet">
+    <h2><span>Press</span></h2>
+    <blockquote class="feature"><p>“The game lets you explore what the language can do in a playful way.”</p><cite><a href="https://jv.jeuxonline.info/actualite/66711/test-ghost-in-the-sql-data-ca-peut-etre-fun-sql" target="_blank" rel="noopener">JeuxOnLine · Review</a></cite></blockquote>
+    <div class="press-wrap"><table class="press">
+      <thead><tr><th>Lang.</th><th>Type</th><th>Outlet</th><th>Quote (in English)</th></tr></thead>
+      <tbody>
+      <tr><td>EN</td><td>Article</td><td><a href="https://indieforgames.com/ghost-in-the-sql-data-learn-sql-game/" target="_blank" rel="noopener">IndieForGames</a></td><td><q>The clauses you write to solve a murder are the same clauses you would write at work on Monday.</q></td></tr>
+      <tr><td>FR</td><td>Review</td><td><a href="https://jv.jeuxonline.info/actualite/66711/test-ghost-in-the-sql-data-ca-peut-etre-fun-sql" target="_blank" rel="noopener">JeuxOnLine</a></td><td><q>The game lets you explore what the language can do in a playful way.</q></td></tr>
+      <tr><td>FR</td><td>Article</td><td><a href="https://www.info-lux.com/gaming-nouveaute-ghost-in-the-sql-data/actualites/" target="_blank" rel="noopener">Info-Lux</a></td><td><q>For someone new to SQL, the investigation gives a clear goal before they even master the language.</q></td></tr>
+      <tr><td>JA</td><td>Article</td><td><a href="https://atmarkit.itmedia.co.jp/ait/articles/2608/28/news022.html" target="_blank" rel="noopener">@IT (ITmedia)</a></td><td><q>The game’s biggest strength is that it does not treat SQL as mere window dressing.</q></td></tr>
+      <tr><td>JA</td><td>Article</td><td><a href="https://news.denfaminicogamer.jp/news/260824f" target="_blank" rel="noopener">電ファミニコゲーマー</a></td><td><q>The game can be enjoyed even without any knowledge of SQL.</q></td></tr>
+      <tr><td>JA</td><td>Review (demo)</td><td><a href="https://gaming-st.com/pc-games/ghost-in-the-sql-data-sql-learning-demo/" target="_blank" rel="noopener">Gaming-ST</a></td><td><q>A practical introduction to SQL.</q></td></tr>
+      </tbody>
+    </table></div>
   </section>
 
   <section class="sheet">
