@@ -474,6 +474,7 @@ Filename      : main.css
 
     #Projectssection {
         height: auto;
+        overflow-x: clip;
     }
 
     #porfoliowarp {
@@ -1074,9 +1075,6 @@ Filename      : main.css
 * GAME BANNERS (full width: screenshot behind, text on the left, trailer on the right)
 * ----------------------------------------------------------------------------------------
 */
-#sectionhero{
-    background: #000000;
-}
 
 #Projectssection .gamebanner__year h3{
     margin: 0;
@@ -1101,8 +1099,27 @@ Filename      : main.css
     background: linear-gradient(90deg, rgba(8, 8, 8, 0.94) 0%, rgba(8, 8, 8, 0.86) 45%, rgba(8, 8, 8, 0.35) 100%);
 }
 
+/* Two banners in a row: the second one cuts into the first along a striped diagonal. */
 .gamebanner + .gamebanner{
-    border-top: 2px solid #f2f2f2;
+    --cut: clamp(36px, 7vw, 120px);
+    margin-top: calc(var(--cut) * -1);
+    padding-top: calc(var(--cut) + 90px);
+    clip-path: polygon(0 var(--cut), 100% 0, 100% 100%, 0 100%);
+}
+
+.gamebanner + .gamebanner::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: calc(var(--cut) + 20px);
+    background: repeating-linear-gradient(-60deg, #080808 0 14px, #f2f2f2 14px 28px);
+    clip-path: polygon(0 var(--cut), 100% 0, 100% 20px, 0 100%);
+}
+
+.gamebanner:has(+ .gamebanner){
+    padding-bottom: calc(clamp(36px, 7vw, 120px) + 70px);
 }
 
 .gamebanner .container{
@@ -1205,4 +1222,373 @@ Filename      : main.css
     .gamebanner h4{
         font-size: 32px;
     }
+}
+
+/*
+* ----------------------------------------------------------------------------------------
+* TOP OF THE PAGE (name in the header, big name on the left, game carousel on the right)
+* ----------------------------------------------------------------------------------------
+*/
+.headerbrand{
+    display: inline-block;
+    padding: 6px 0;
+    font-size: 18px;
+    white-space: nowrap;
+    color: #f2f2f2;
+}
+
+.headerbrand:hover{
+    color: #f2f2f2;
+    text-decoration: underline;
+}
+
+#headermain .navpage{
+    text-align: right !important;
+}
+
+#sectionhero{
+    --edge: 47%;
+    position: relative;
+    isolation: isolate;
+    display: flex;
+    align-items: center;
+    min-height: clamp(620px, 100vh, 860px);
+    padding: 120px 0 60px;
+    overflow: hidden;
+    background: #080808;
+}
+
+/* The stripes are white on transparent: keep them black and white on light art too. */
+#headermain > img,
+#sectionhero .blackTransition{
+    background: #080808;
+}
+
+#sectionhero .blackTransition{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    line-height: 0;
+}
+
+/* The scenery of the current game fills the right side. */
+.hero__backdrop,
+.hero__backdrop span{
+    position: absolute;
+    inset: 0;
+}
+
+.hero__backdrop{
+    z-index: -2;
+    left: 38%;
+}
+
+.hero__backdrop span{
+    background-position: center;
+    background-size: cover;
+    opacity: 0;
+    transition: opacity 0.8s ease;
+}
+
+.hero__backdrop span.is-active{
+    opacity: 1;
+}
+
+/* Darker towards the bottom, where the caption is. */
+.hero__backdrop span:not(.hero__paper)::after{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(transparent 50%, rgba(8, 8, 8, 0.8));
+}
+
+/* Ghost in the SQL Data: its squared paper. */
+.hero__paper{
+    background-color: #ede8dc;
+    background-image:
+        linear-gradient(rgba(96, 140, 140, 0.22) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(96, 140, 140, 0.22) 1px, transparent 1px);
+    background-size: 32px 32px !important;
+}
+
+/* Black side with the same striped diagonal as the home page. */
+.hero__slab{
+    position: absolute;
+    z-index: -1;
+    top: 0;
+    bottom: 0;
+    right: calc(100% - var(--edge));
+    width: 100%;
+    background: #080808;
+    transform: skewX(-6.7deg);
+}
+
+.hero__slab::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    right: -1px;
+    width: 22px;
+    background: repeating-linear-gradient(-30deg, #080808 0 11px, #f2f2f2 11px 22px);
+}
+
+.hero__layout{
+    display: grid;
+    grid-template-columns: var(--edge) minmax(0, 1fr);
+    align-items: center;
+    width: 100%;
+}
+
+.hero__layout::before,
+.hero__layout::after,
+.hero__links::before,
+.hero__links::after,
+.pick__tabs::before,
+.pick__tabs::after,
+.pick__captions::before,
+.pick__captions::after{
+    content: none;
+}
+
+.hero__name{
+    padding-left: max(15px, calc((100vw - 1110px) / 2));
+    color: #f2f2f2;
+}
+
+.hero__name h1{
+    margin: 14px 0 0 -0.05em;
+    font-size: clamp(56px, 7.6vw, 124px);
+    font-weight: 700;
+    line-height: 0.95;
+    letter-spacing: -0.03em;
+    text-transform: uppercase;
+}
+
+.hero__name h1 span{
+    display: block;
+}
+
+.hero__typed{
+    min-height: 32px;
+    margin: 22px 0 30px;
+    white-space: nowrap;
+}
+
+.hero__links{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.hero__links a{
+    padding: 11px 22px;
+    border: 1px solid #f2f2f2;
+    font-weight: 600;
+    color: #f2f2f2;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.hero__links a:first-child,
+.hero__links a:hover{
+    background: #f2f2f2;
+    color: #080808;
+}
+
+.hero__links a:first-child:hover{
+    background: #080808;
+    color: #f2f2f2;
+}
+
+.pick{
+    --card: clamp(200px, 23vw, 340px);
+    color: #f2f2f2;
+    text-align: center;
+}
+
+.pick.is-light{
+    color: #080808;
+}
+
+.pick__stage{
+    position: relative;
+    height: calc(var(--card) * 896 / 748);
+}
+
+.pick__card{
+    position: absolute;
+    top: 0;
+    left: calc(50% - var(--card) / 2);
+    width: var(--card);
+    border: 3px solid #f2f2f2;
+    transition: transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1), filter 0.6s ease;
+}
+
+.pick__card img{
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.pick__card[data-place="front"]{
+    z-index: 3;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+}
+
+.pick__card[data-place="left"]{
+    z-index: 1;
+    transform: translateX(-56%) scale(0.76) rotate(-4deg);
+    filter: brightness(0.5);
+}
+
+.pick__card[data-place="right"]{
+    z-index: 2;
+    transform: translateX(56%) scale(0.76) rotate(4deg);
+    filter: brightness(0.5);
+}
+
+.pick__card:not([data-place="front"]):hover{
+    filter: brightness(0.85);
+}
+
+.pick__captions{
+    display: grid;
+    margin-top: 26px;
+}
+
+.pick__caption{
+    grid-area: 1 / 1;
+    margin: 0;
+    visibility: hidden;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+.pick__caption.is-active{
+    visibility: visible;
+    opacity: 1;
+}
+
+.pick__caption strong{
+    display: block;
+    color: inherit;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.pick__tabs{
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 8px;
+}
+
+.pick__tab{
+    position: relative;
+    width: 56px;
+    height: 30px;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: inherit;
+    cursor: pointer;
+}
+
+.pick__tab::before,
+.pick__tab::after{
+    content: "";
+    position: absolute;
+    top: 12px;
+    left: 0;
+    width: 100%;
+    height: 6px;
+    background: currentColor;
+    opacity: 0.35;
+    transform: skewX(-30deg);
+    transform-origin: left;
+}
+
+.pick__tab::after{
+    display: none;
+}
+
+.pick__tab[aria-pressed="true"]::after{
+    display: block;
+    opacity: 1;
+}
+
+.is-playing .pick__tab[aria-pressed="true"]::after{
+    animation: pickfill 5s linear both;
+}
+
+.is-playing:hover .pick__tab::after,
+.is-playing:focus-within .pick__tab::after{
+    animation-play-state: paused !important;
+}
+
+@keyframes pickfill{
+    from{ transform: skewX(-30deg) scaleX(0); }
+    to{ transform: skewX(-30deg) scaleX(1); }
+}
+
+#sectionhero a:focus-visible,
+#sectionhero button:focus-visible{
+    outline: 3px solid currentColor;
+    outline-offset: 4px;
+}
+
+@media (min-width: 1600px){
+    #sectionhero{
+        --edge: 51%;
+    }
+}
+
+@media (max-width: 899px){
+    #sectionhero{
+        display: block;
+        min-height: 0;
+        padding: 120px 0 44px;
+    }
+
+    .hero__slab{
+        display: none;
+    }
+
+    .hero__backdrop{
+        left: 0;
+    }
+
+    .hero__layout{
+        display: block;
+    }
+
+    .hero__name{
+        margin-top: -120px;
+        padding: 124px 15px 34px;
+        background: #080808;
+    }
+
+    .hero__name h1{
+        font-size: clamp(52px, 17vw, 120px);
+    }
+
+    .pick{
+        --card: min(52vw, 300px);
+        padding-top: 50px;
+        background: repeating-linear-gradient(-60deg, #080808 0 11px, #f2f2f2 11px 22px) top / 100% 16px no-repeat;
+    }
+}
+
+@media (prefers-reduced-motion: reduce){
+    .pick__card,
+    .pick__caption,
+    .hero__backdrop span{
+        transition: none;
+    }
+}
+
+#headermain .navicon .navicon__bar::before,
+#headermain .navicon .navicon__bar::after{
+    background: #f2f2f2;
 }

@@ -33,12 +33,7 @@
         <div class="container">
             <div class="row headerwrap">
                 <div class="col-xs-12 col-md-12 col-lg-2">
-                    <!-- wrap logo -->
-                    <!-- <div class="headerwrap__logo">
-                        <img src="./asset/page/logo-2.png" alt="logo" class="img-fluid logoHeader"
-                            style="height: 30px;" />
-                    </div> -->
-                    <!-- end wrap logo -->
+                    <a class="headerbrand" href="/">Isaac <strong>MENARD</strong></a>
                     <!-- navigation icon  -->
                     <div class="navicon d-block d-lg-none">
                         <div class="navicon__bar"></div>
@@ -82,23 +77,38 @@
         </div>
     </div>
     
-    <br>
-    <br>
     <div id="sectionhero" class="sectionblock">
-        <div class="container" style="padding-bottom: 5vw">
-            <div class="row h-100 d-flex align-items-center justify-content-center">
-                <div id="rowFirstSection"
-                    class="col-lg-12 align-items-center justify-content-center align-items-lg-center justify-content-lg-center text-center text-lg-center d-flex order-1 order-lg-0 ">
-                    <div class="infohero ">
-                        <p class="infohero__p">Hello, I'm</p>
-                        <h1 class="infohero__title">Isaac
-                            <span>MENARD</span>
-                        </h1>
-                        <br>
-                        <span id="typed-text"></span>
-                        <span class="cursor blink">&nbsp;</span>
-                        <br> 
-                    </div>
+        <div class="hero__backdrop" aria-hidden="true">
+            <span class="is-active hero__paper"></span>
+            <span style="background-image: url('/presskit/sheepseeker/screenshots/screenshot_06.jpg');"></span>
+            <span style="background-image: url('Candellum/media/hero-background.jpg');"></span>
+        </div>
+        <div class="hero__slab" aria-hidden="true"></div>
+        <div class="hero__layout">
+            <div class="hero__name">
+                <p class="infohero__p">Hello, I'm</p>
+                <h1>Isaac <span>Menard</span></h1>
+                <div class="hero__typed"><span id="typed-text"></span><span class="cursor blink">&nbsp;</span></div>
+                <div class="hero__links">
+                    <a href="#Projectssection">See my games</a>
+                    <a target="_blank" rel="noopener noreferrer" href="https://store.steampowered.com/developer/is02ac"><i class="fa-brands fa-steam" aria-hidden="true"></i> Steam</a>
+                </div>
+            </div>
+            <div class="pick is-light">
+                <div class="pick__stage">
+                    <a class="pick__card" data-place="front" data-light href="/presskit/ghostinthesqldata/"><img src="/presskit/ghostinthesqldata/art/vertical-capsule-748x896.png" alt="Ghost in the SQL Data" width="748" height="896"></a>
+                    <a class="pick__card" data-place="right" href="/presskit/sheepseeker/"><img src="/presskit/sheepseeker/art/vertical-capsule-748x896.jpg" alt="Sheep Seeker" width="748" height="896"></a>
+                    <a class="pick__card" data-place="left" target="_blank" rel="noopener noreferrer" href="https://store.steampowered.com/app/4514790/Candellum/"><img src="Candellum/media/vertical-capsule.jpg" alt="Candellum" width="748" height="896"></a>
+                </div>
+                <div class="pick__captions">
+                    <p class="pick__caption is-active"><strong>Ghost in the SQL Data</strong> Detective game, 2026</p>
+                    <p class="pick__caption"><strong>Sheep Seeker</strong> Co-op 3D platformer, 2025</p>
+                    <p class="pick__caption"><strong>Candellum</strong> Hack'n slash, 2026</p>
+                </div>
+                <div class="pick__tabs">
+                    <button class="pick__tab" type="button" aria-pressed="true" aria-label="Show Ghost in the SQL Data"></button>
+                    <button class="pick__tab" type="button" aria-pressed="false" aria-label="Show Sheep Seeker"></button>
+                    <button class="pick__tab" type="button" aria-pressed="false" aria-label="Show Candellum"></button>
                 </div>
             </div>
         </div>
@@ -741,6 +751,7 @@
     <script src="./javascript/vendor/shufle.js"></script>
     <!-- script -->
     <script src="./javascript/main.js"></script>
+    <script src="javascript/hero.js"></script>
 </body>
 
 </html>
