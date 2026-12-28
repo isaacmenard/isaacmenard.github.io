@@ -1,0 +1,232 @@
+/* Home page: choose between the Data Engineer and Game Development portfolios. */
+
+@font-face { font-family: "Poppins"; font-weight: 700; src: url("../font/Poppins-Bold.woff2") format("woff2"); font-display: swap; }
+@font-face { font-family: "Poppins"; font-weight: 600; src: url("../font/Poppins-SemiBold.woff2") format("woff2"); font-display: swap; }
+@font-face { font-family: "Poppins"; font-weight: 400; src: url("../font/Poppins-Regular.woff2") format("woff2"); font-display: swap; }
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font: 400 15px/1.55 "Poppins", sans-serif;
+    color: #080808;
+    background: #ffffff;
+    -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, p { margin: 0; }
+a { color: inherit; text-decoration: none; }
+
+.home {
+    --name-top: clamp(28px, 6.5vh, 90px);
+    position: relative;
+    isolation: isolate;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    background: #ffffff;
+}
+
+.home__grid {
+    position: absolute;
+    inset: 0;
+    background: url("../asset/portfolio/SVG/grid.png") 0 0 / 86px;
+    filter: invert(1);
+    opacity: 0.1;
+}
+
+/* Black half. The skew pivots on the name, so the edge always falls between
+   "Isaac" and "MENARD" whatever the window size. */
+.home__dark {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    width: 100%;
+    background: #000000;
+    transform: skewX(-6.7deg);
+    transform-origin: 0 calc(var(--name-top) + 73px);
+}
+
+.home__dark::before {
+    content: "";
+    position: absolute;
+    top: calc(var(--name-top) + 170px);
+    bottom: 0;
+    left: -1px;
+    width: 23px;
+    background: repeating-linear-gradient(-30deg, #000000 0 11px, #ffffff 11px 22px);
+}
+
+/* White text in difference mode: black on the white half, white on the black one. */
+.name {
+    position: relative;
+    padding-top: var(--name-top);
+    color: #ffffff;
+    mix-blend-mode: difference;
+}
+
+.name p {
+    width: calc(50% - 13px);
+    text-align: right;
+    font-size: 20px;
+    font-style: italic;
+}
+
+.name h1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 26px;
+    font-size: 76px;
+    font-weight: 600;
+    line-height: 1.05;
+    letter-spacing: -1.5px;
+}
+
+.name h1 span:first-child { text-align: right; }
+
+.sides {
+    position: relative;
+    flex: 1;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.side {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 78px 36px;
+}
+
+.side--data { padding-right: 120px; }
+.side--game { padding-left: 48px; padding-right: 66px; color: #f2f2f2; }
+
+.card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    width: 100%;
+    min-height: 384px;
+    margin: auto 0;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card--data {
+    max-width: 560px;
+    padding: 32px 40px;
+    background: #ffffff;
+    border: 2.5px solid #080808;
+    box-shadow: 10px 10px 0 rgba(8, 8, 8, 0.14);
+}
+
+.card--game {
+    max-width: 640px;
+    padding: 48px 12%;
+    background: url("../asset/portfolio/background.png") center / 100% 100% no-repeat;
+}
+
+.card:hover, .card:focus-visible { transform: translateY(-4px); }
+.card--data:hover, .card--data:focus-visible { box-shadow: 14px 14px 0 rgba(8, 8, 8, 0.2); }
+
+a:focus-visible { outline: 3px solid currentColor; outline-offset: 6px; }
+
+.card h2 {
+    margin-bottom: 14px;
+    font-size: clamp(28px, 2.9vw, 42px);
+    font-weight: 600;
+    line-height: 1.12;
+}
+
+.card p { max-width: 430px; text-wrap: balance; }
+
+.flow {
+    display: flex;
+    align-items: center;
+    align-self: stretch;
+    margin-bottom: 22px;
+}
+
+.flow i {
+    display: grid;
+    place-items: center;
+    width: 46px;
+    height: 46px;
+    border: 1.5px solid #080808;
+    font-size: 18px;
+}
+
+.flow i:last-child { background: #080808; color: #ffffff; }
+.flow b { flex: 1; height: 1.5px; background: #080808; }
+
+.pills { display: flex; flex-wrap: wrap; gap: 10px; margin: 24px 0 28px; }
+
+.pills span {
+    padding: 6px 12px;
+    border: 1px solid currentColor;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.card--data .pills span { background: #f2f2f2; }
+
+.cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 11px 20px;
+    border: 1px solid #080808;
+    background: #080808;
+    color: #ffffff;
+    font-weight: 700;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.card:hover .cta { background: #f2f2f2; color: #080808; }
+.card--game .cta { border-color: #f2f2f2; background: #f2f2f2; color: #080808; }
+.card--game:hover .cta { background: #080808; color: #f2f2f2; }
+
+.links { display: flex; gap: 26px; align-self: flex-start; padding-top: 28px; }
+.side--game .links { align-self: flex-end; }
+.links a:hover { text-decoration: underline; }
+.links i { margin-right: 6px; }
+
+/* Stacked: white half on top, black half below. */
+@media (max-width: 1099px) {
+    .home__dark { display: none; }
+
+    .name { color: #080808; mix-blend-mode: normal; text-align: center; }
+    .name p { width: auto; text-align: center; }
+    .name h1 { display: block; font-size: clamp(38px, 11vw, 76px); }
+
+    .sides { grid-template-columns: 1fr; }
+    .side { padding: 32px 24px 28px; }
+
+    .side--game {
+        position: relative;
+        padding-top: 52px;
+        background: #000000;
+    }
+
+    .side--game::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 16px;
+        background: repeating-linear-gradient(-60deg, #000000 0 11px, #ffffff 11px 22px);
+    }
+
+    .card { min-height: 0; }
+    .card--data { padding: 28px 24px; }
+    .card--game { min-height: 350px; }
+    .links, .side--game .links { align-self: center; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .card, .cta { transition: none; }
+    .card:hover, .card:focus-visible { transform: none; }
+}

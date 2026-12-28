@@ -1068,3 +1068,141 @@ Filename      : main.css
 #servicesection{
     overflow: hidden;
 }
+
+/*
+* ----------------------------------------------------------------------------------------
+* GAME BANNERS (full width: screenshot behind, text on the left, trailer on the right)
+* ----------------------------------------------------------------------------------------
+*/
+#sectionhero{
+    background: #000000;
+}
+
+#Projectssection .gamebanner__year h3{
+    margin: 0;
+    padding: 50px 0 28px;
+    font-size: 30px;
+    font-weight: 600;
+}
+
+.gamebanner{
+    position: relative;
+    padding: 90px 0;
+    background-color: #080808;
+    background-position: center;
+    background-size: cover;
+    color: #f2f2f2;
+}
+
+.gamebanner::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, rgba(8, 8, 8, 0.94) 0%, rgba(8, 8, 8, 0.86) 45%, rgba(8, 8, 8, 0.35) 100%);
+}
+
+.gamebanner + .gamebanner{
+    border-top: 2px solid #f2f2f2;
+}
+
+.gamebanner .container{
+    position: relative;
+    display: grid;
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    gap: 56px;
+    align-items: center;
+}
+
+/* Bootstrap's clearfix pseudo-elements would take up grid cells. */
+.gamebanner .container::before,
+.gamebanner .container::after,
+.gamebanner dl div::before,
+.gamebanner dl div::after,
+.gamebanner__links::before,
+.gamebanner__links::after{
+    content: none;
+}
+
+.gamebanner h4{
+    margin: 0 0 16px;
+    font-size: 40px;
+    font-weight: 600;
+    line-height: 1.12;
+}
+
+.gamebanner p{
+    margin: 0 0 22px;
+}
+
+.gamebanner dl{
+    margin: 0 0 28px;
+}
+
+.gamebanner dl div{
+    display: grid;
+    grid-template-columns: 92px 1fr;
+    padding: 7px 0;
+    border-top: 1px solid rgba(242, 242, 242, 0.3);
+}
+
+.gamebanner dt{
+    font-weight: 600;
+}
+
+.gamebanner dd{
+    margin: 0;
+}
+
+.gamebanner__links{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.gamebanner__links .btn{
+    padding: 10px 20px;
+    border: 1px solid #f2f2f2;
+    border-radius: 0;
+    background: #f2f2f2;
+    color: #080808;
+    font-weight: 600;
+}
+
+.gamebanner__links .btn + .btn,
+.gamebanner__links .btn:hover{
+    background: #080808;
+    color: #f2f2f2;
+}
+
+.gamebanner__links .btn + .btn:hover{
+    background: #f2f2f2;
+    color: #080808;
+}
+
+.gamebanner__video{
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: 3px solid #f2f2f2;
+    background: #080808;
+    object-fit: cover;
+}
+
+@media (max-width: 991px){
+    .gamebanner{
+        padding: 48px 0;
+    }
+
+    .gamebanner::before{
+        background: rgba(8, 8, 8, 0.86);
+    }
+
+    .gamebanner .container{
+        grid-template-columns: minmax(0, 1fr);
+        gap: 32px;
+    }
+
+    .gamebanner h4{
+        font-size: 32px;
+    }
+}

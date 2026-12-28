@@ -90,16 +90,8 @@ Filename      : responsive.css
         margin-bottom: -100px;
     }
 
-    #sectionhero iframe{
-        visibility: hidden;
-    }
-
-    #sectionhero iframe{
-        visibility: hidden;
-    }
-
     #rowFirstSection{
-        background-color: rgba(0, 0, 0, 0.943);
+        background-color: #000000;
         background-image: none;
     }
     #Projectssection h3{

@@ -1,14 +1,65 @@
 <!DOCTYPE html>
-<html>
-<head>
-<title>....</title>
+<html lang="en">
 
-<meta http-equiv="refresh" content="0; URL=/DataEngineer/">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Isaac MENARD - Portfolio</title>
+    <meta name="description" content="Portfolio of Isaac Menard: data engineering and game development projects.">
+    <meta name="author" content="Isaac MENARD">
+    <meta property="og:title" content="Isaac MENARD - Portfolio">
+    <meta property="og:description" content="Data engineering and game development projects.">
+    <meta property="og:url" content="https://isaacmenard.github.io/">
+    <meta property="og:site_name" content="Isaac - Portfolio">
+    <link rel="icon" type="image/png" sizes="32x32" href="asset/page/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="asset/page/favicon-16x16.png">
+    <link href="css/vendor/fontawesome/all.min.css" rel="stylesheet">
+    <link href="css/home.css" rel="stylesheet">
 </head>
 
 <body>
- <p>Click <a href="DataEngineer/">here</a> to access to the portfolio</p>
-  <p></p>
+    <div class="home">
+        <div class="home__grid" aria-hidden="true"></div>
+        <div class="home__dark" aria-hidden="true"></div>
+
+        <header class="name">
+            <p>Hello, I am</p>
+            <h1><span>Isaac</span> <span>MENARD</span></h1>
+        </header>
+
+        <main class="sides">
+            <section class="side side--data">
+                <a class="card card--data" href="DataEngineer/">
+                    <div class="flow" aria-hidden="true">
+                        <i class="fa-solid fa-plug"></i><b></b>
+                        <i class="fa-solid fa-cloud"></i><b></b>
+                        <i class="fa-solid fa-database"></i><b></b>
+                        <i class="fa-solid fa-chart-column"></i>
+                    </div>
+                    <h2>Data Engineer</h2>
+                    <p>Analytics and machine learning pipelines, from ingestion to analysis-ready SQL models.</p>
+                    <div class="pills"><span>Airflow</span> <span>AWS / OVH</span> <span>ETL</span> <span>SQL</span></div>
+                    <span class="cta">See data projects <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+                </a>
+                <nav class="links" aria-label="Profiles">
+                    <a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/isaac-menard/"><i class="fa-brands fa-linkedin" aria-hidden="true"></i> LinkedIn</a>
+                    <a target="_blank" rel="noopener noreferrer" href="https://www.kaggle.com/isaacmenard"><i class="fa-brands fa-kaggle" aria-hidden="true"></i> Kaggle</a>
+                </nav>
+            </section>
+
+            <section class="side side--game">
+                <a class="card card--game" href="GameDesign/">
+                    <h2>Game Development</h2>
+                    <p>Four games released on Steam, plus combat and level design projects.</p>
+                    <div class="pills"><span>Game design</span> <span>Combat</span> <span>Level design</span></div>
+                    <span class="cta">See games <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+                </a>
+                <nav class="links" aria-label="Steam">
+                    <a target="_blank" rel="noopener noreferrer" href="https://store.steampowered.com/developer/is02ac"><i class="fa-brands fa-steam" aria-hidden="true"></i> Steam page</a>
+                </nav>
+            </section>
+        </main>
+    </div>
 </body>
 
 </html>
