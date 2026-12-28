@@ -2,30 +2,40 @@ GHOST IN THE SQL DATA - FACT SHEET
 
 Developer / publisher : Isaac Menard (solo developer)
 Genre                 : Detective, puzzle, educational. You solve cases by writing real SQL
-Release date          : October 29, 2026, 08:00 UTC
+Release date          : Out now, released October 29, 2026
 Platforms             : Steam, Windows 10+ and macOS 11+
-Price                 : $9.99 / £9.09 / €8.99, 10% off for the first 14 days
+Price                 : $9.99 / £9.09 / €8.99
+Demo                  : Free, https://store.steampowered.com/app/5072550
+Content               : 12 cases (3 to learn the basics, 9 more), level editor,
+                        community cases on the Steam Workshop
 Languages             : English, French, German, Italian, Spanish, Brazilian Portuguese,
-                        Japanese, Korean, Russian, Simplified Chinese
-Steam features        : Achievements, Steam Cloud, Steam Workshop, level editor,
+                        Japanese, Korean, Russian, Simplified Chinese, Traditional Chinese
+Steam features        : 39 achievements, Steam Cloud, Steam Workshop, level editor,
                         full controller support, Family Sharing
 Wishlists             : 100,000+
 Steam page            : https://store.steampowered.com/app/5072430
 Press contact         : menardisaac@gmail.com
 
 SHORT DESCRIPTION
-A call reported a school fire 14 minutes before the first witness saw it. Find out who
-made it, in SQL, by exploring a year of Paris emergency calls.
+Solve crimes in Paris by programming with SQL. A call reported a school fire 14 minutes
+before the first witness saw it. Find out who made it, in SQL, by exploring a year of
+Paris emergency calls.
 
 LONG DESCRIPTION
 Here is a case. Use SQL to search a year of calls to the Paris Emergency Switchboard.
 Find who called 14 minutes before the first witness saw the school on fire.
 
-Use SQL to explore the data, filter it and join the tables. The first cases teach you
-the basics, and the later ones only give you the question.
+Use SQL to explore the data, filter it and join the tables. The first 3 cases teach you
+the basics, and the 9 others only give you the question. Hints and a SQL help card are
+there if you get stuck.
 
 Use an investigator's board to pin your results, their charts and your notes, then
 connect the clues to solve the case.
 
-Every case takes place in Paris: a school fire, a metro ticket with no name, or even a
-crown stolen from the Musee d'Orsay.
+Camille knows Reyes very well... and she already has her eye on you!
+
+Every case takes place in Paris: a school fire, 6 bank robberies, a metro ticket with no
+name, or even a crown stolen from the Musee d'Orsay!
+
+You can also make your own cases with the level editor, and play the ones other players
+share on the Steam Workshop.
