@@ -1,0 +1,19 @@
+﻿GHOST IN THE SQL DATA - GERMAN
+
+SHORT DESCRIPTION
+Löse Verbrechen in Paris, indem du mit SQL programmierst. Ein Anruf meldete einen Schulbrand 14 Minuten, bevor der erste Zeuge ihn sah. Finde mit SQL heraus, wer angerufen hat, und durchsuche dafür ein Jahr Pariser Notrufe. Neu bei SQL? Die ersten Fälle bringen es dir bei.
+
+LONG DESCRIPTION
+Löse Verbrechen in Paris, indem du mit SQL programmierst.
+
+Hier ist ein Fall. Durchsuche mit SQL ein Jahr Anrufe der Pariser Notrufzentrale und finde heraus, wer anrief, 14 Minuten bevor der erste Zeuge die Schule brennen sah.
+
+Nutze SQL, um die Daten zu untersuchen, sie zu filtern und die Tabellen zu verknüpfen. Die ersten 3 Fälle bringen dir die Grundlagen bei, die 9 anderen stellen nur die Frage. Wenn du nicht weiterkommst, helfen dir Hinweise und eine SQL-Hilfe.
+
+Nutze eine Ermittlertafel, um deine Ergebnisse, ihre Diagramme und deine Notizen anzuheften, und verbinde dann die Hinweise, um den Fall zu lösen.
+
+Jeder Fall spielt in Paris: ein Schulbrand, 6 Banküberfälle, ein Metroticket ohne Namen oder sogar eine Krone, die aus dem Musée d’Orsay gestohlen wurde!
+
+Mit dem Level-Editor kannst du auch eigene Fälle erstellen und die Fälle spielen, die andere im Steam Workshop teilen.
+
+https://store.steampowered.com/app/5072430

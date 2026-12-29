@@ -113,6 +113,11 @@
   table.press td:last-child { font-style: italic; }
   table.press q { quotes: "“" "”"; }
   table.press .none { color: var(--board-line); font-style: normal; }
+  table.langs th { text-align: left; font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-soft); padding: 6px 10px; border-bottom: 2px solid var(--ink); }
+  table.langs td, table.langs td:first-child { display: table-cell; width: auto !important; font-size: .95rem; padding: 9px 10px; border-bottom: 1px solid var(--board-line); }
+  table.langs td:first-child { text-transform: none; letter-spacing: 0; color: var(--ink); }
+  table.langs td span { font-weight: 400; color: var(--ink-muted); }
+  table.langs td a { display: inline-block; margin-right: 14px; }
 </style>
 </head>
 <body>
@@ -124,7 +129,7 @@
     <p class="release">Steam · Windows &amp; macOS · Out now</p>
     <div class="actions">
       <a class="btn primary" href="https://store.steampowered.com/app/5072430">Steam page</a>
-      <a class="btn" href="presskit.zip">Download everything (.zip)</a>
+      <a class="btn" href="presskit.zip">Download the English kit (.zip)</a>
     </div>
   </section>
 
@@ -179,7 +184,29 @@
     <ul class="downloads" style="margin-top:14px">
       <li><a href="trailer/ghost-in-the-sql-data-trailer.mp4" download>Trailer, 1080p60 MP4, 1 min 11 s</a></li>
       <li><a href="trailer/gameplay-clip-15s.mp4" download>Gameplay clip, 1080p60 MP4, 15 s</a></li>
+      <li><a href="#languages">Trailer in 10 other languages</a></li>
     </ul>
+  </section>
+
+  <section class="sheet" id="languages">
+    <h2><span>Trailer and texts by language</span></h2>
+    <table class="langs">
+      <thead><tr><th>Language</th><th>Trailer</th><th>Description</th></tr></thead>
+      <tbody>
+        <tr><td>English</td><td><a href="trailer/ghost-in-the-sql-data-trailer.mp4" target="_blank" rel="noopener" aria-label="Watch the trailer, English">Watch</a> <a href="trailer/ghost-in-the-sql-data-trailer.mp4" download aria-label="Download the trailer, English">Download</a></td><td><a href="texts/description-en.txt" download aria-label="Download the description, English">Download</a></td></tr>
+        <tr><td>French<br><span lang="fr">Français</span></td><td><a href="trailer/ghost-in-the-sql-data-trailer-fr.mp4" target="_blank" rel="noopener" aria-label="Watch the trailer, French">Watch</a> <a href="trailer/ghost-in-the-sql-data-trailer-fr.mp4" download aria-label="Download the trailer, French">Download</a></td><td><a href="texts/description-fr.txt" download aria-label="Download the description, French">Download</a></td></tr>
+        <tr><td>German<br><span lang="de">Deutsch</span></td><td><a href="trailer/ghost-in-the-sql-data-trailer-de.mp4" target="_blank" rel="noopener" aria-label="Watch the trailer, German">Watch</a> <a href="trailer/ghost-in-the-sql-data-trailer-de.mp4" download aria-label="Download the trailer, German">Download</a></td><td><a href="texts/description-de.txt" download aria-label="Download the description, German">Download</a></td></tr>
+        <tr><td>Italian<br><span lang="it">Italiano</span></td><td><a href="trailer/ghost-in-the-sql-data-trailer-it.mp4" target="_blank" rel="noopener" aria-label="Watch the trailer, Italian">Watch</a> <a href="trailer/ghost-in-the-sql-data-trailer-it.mp4" download aria-label="Download the trailer, Italian">Download</a></td><td><a href="texts/description-it.txt" download aria-label="Download the description, Italian">Download</a></td></tr>
+        <tr><td>Spanish (Spain)<br><span lang="es">Español</span></td><td><a href="trailer/ghost-in-the-sql-data-trailer-es.mp4" target="_blank" rel="noopener" aria-label="Watch the trailer, Spanish (Spain)">Watch</a> <a href="trailer/ghost-in-the-sql-data-trailer-es.mp4" download aria-label="Download the trailer, Spanish (Spain)">Download</a></td><td><a href="texts/description-es.txt" download aria-label="Download the description, Spanish (Spain)">Download</a></td></tr>
+        <tr><td>Brazilian Portuguese<br><span lang="pt-BR">Português (Brasil)</span></td><td><a href="trailer/ghost-in-the-sql-data-trailer-pt.mp4" target="_blank" rel="noopener" aria-label="Watch the trailer, Brazilian Portuguese">Watch</a> <a href="trailer/ghost-in-the-sql-data-trailer-pt.mp4" download aria-label="Download the trailer, Brazilian Portuguese">Download</a></td><td><a href="texts/description-pt.txt" download aria-label="Download the description, Brazilian Portuguese">Download</a></td></tr>
+        <tr><td>Japanese<br><span lang="ja">日本語</span></td><td><a href="trailer/ghost-in-the-sql-data-trailer-ja.mp4" target="_blank" rel="noopener" aria-label="Watch the trailer, Japanese">Watch</a> <a href="trailer/ghost-in-the-sql-data-trailer-ja.mp4" download aria-label="Download the trailer, Japanese">Download</a></td><td><a href="texts/description-ja.txt" download aria-label="Download the description, Japanese">Download</a></td></tr>
+        <tr><td>Korean<br><span lang="ko">한국어</span></td><td><a href="trailer/ghost-in-the-sql-data-trailer-ko.mp4" target="_blank" rel="noopener" aria-label="Watch the trailer, Korean">Watch</a> <a href="trailer/ghost-in-the-sql-data-trailer-ko.mp4" download aria-label="Download the trailer, Korean">Download</a></td><td><a href="texts/description-ko.txt" download aria-label="Download the description, Korean">Download</a></td></tr>
+        <tr><td>Russian<br><span lang="ru">Русский</span></td><td><a href="trailer/ghost-in-the-sql-data-trailer-ru.mp4" target="_blank" rel="noopener" aria-label="Watch the trailer, Russian">Watch</a> <a href="trailer/ghost-in-the-sql-data-trailer-ru.mp4" download aria-label="Download the trailer, Russian">Download</a></td><td><a href="texts/description-ru.txt" download aria-label="Download the description, Russian">Download</a></td></tr>
+        <tr><td>Simplified Chinese<br><span lang="zh-Hans">简体中文</span></td><td><a href="trailer/ghost-in-the-sql-data-trailer-zh.mp4" target="_blank" rel="noopener" aria-label="Watch the trailer, Simplified Chinese">Watch</a> <a href="trailer/ghost-in-the-sql-data-trailer-zh.mp4" download aria-label="Download the trailer, Simplified Chinese">Download</a></td><td><a href="texts/description-zh.txt" download aria-label="Download the description, Simplified Chinese">Download</a></td></tr>
+        <tr><td>Traditional Chinese<br><span lang="zh-Hant">繁體中文</span></td><td><a href="trailer/ghost-in-the-sql-data-trailer-hant.mp4" target="_blank" rel="noopener" aria-label="Watch the trailer, Traditional Chinese">Watch</a> <a href="trailer/ghost-in-the-sql-data-trailer-hant.mp4" download aria-label="Download the trailer, Traditional Chinese">Download</a></td><td><a href="texts/description-hant.txt" download aria-label="Download the description, Traditional Chinese">Download</a></td></tr>
+      </tbody>
+    </table>
+    <p class="note">Trailers: 1080p60 MP4. Descriptions: short and long, in a text file. The screenshots and key art are in English.</p>
   </section>
 
   <section class="sheet">

@@ -1,0 +1,19 @@
+﻿GHOST IN THE SQL DATA - SPANISH (SPAIN)
+
+SHORT DESCRIPTION
+Resuelve crímenes en París programando con SQL. Una llamada avisó del incendio de un colegio 14 minutos antes de que el primer testigo lo viera. Averigua con SQL quién la hizo, revisando un año de llamadas de emergencia en París. ¿Nunca has usado SQL? Los primeros expedientes te enseñan.
+
+LONG DESCRIPTION
+Resuelve crímenes en París programando con SQL.
+
+Aquí tienes un expediente. Usa SQL para revisar un año de llamadas de la Centralita de Emergencias de París y averigua quién llamó 14 minutos antes de que el primer testigo viera arder el colegio.
+
+Usa SQL para explorar los datos, filtrarlos y unir las tablas. Los 3 primeros expedientes te enseñan lo básico y los otros 9 solo te plantean la pregunta. Si te atascas, tienes pistas y la ayuda de SQL.
+
+Usa una pizarra de investigador para fijar tus resultados, sus gráficos y tus notas, y luego une las pistas para resolver el expediente.
+
+Todos los expedientes transcurren en París: el incendio de un colegio, 6 atracos a bancos, un billete de metro sin nombre ¡o incluso una corona robada del Musée d’Orsay!
+
+También puedes crear tus propios expedientes con el editor de niveles y jugar a los que otros jugadores comparten en Steam Workshop.
+
+https://store.steampowered.com/app/5072430

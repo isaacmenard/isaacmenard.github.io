@@ -1,0 +1,19 @@
+﻿GHOST IN THE SQL DATA - ENGLISH
+
+SHORT DESCRIPTION
+Solve crimes in Paris by programming with SQL. A call reported a school fire 14 minutes before the first witness saw it. Find out who made it, in SQL, by exploring a year of Paris emergency calls. New to SQL? The first cases teach you.
+
+LONG DESCRIPTION
+Solve crimes in Paris by programming with SQL.
+
+Here is a case. Use SQL to search a year of calls to the Paris Emergency Switchboard. Find who called 14 minutes before the first witness saw the school on fire.
+
+Use SQL to explore the data, filter it and join the tables. The first 3 cases teach you the basics, and the 9 others only give you the question. Hints and a SQL help card are there if you get stuck.
+
+Use an investigator’s board to pin your results, their charts and your notes, then connect the clues to solve the case.
+
+Every case takes place in Paris: a school fire, 6 bank robberies, a metro ticket with no name, or even a crown stolen from the Musée d’Orsay!
+
+You can also make your own cases with the level editor, and play the ones other players share on the Steam Workshop.
+
+https://store.steampowered.com/app/5072430
